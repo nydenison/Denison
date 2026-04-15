@@ -1,0 +1,10 @@
+
+ccxt
+pandas
+numpy
+scikit-learn
+python-dotenv
+requests
+fastapi
+uvicorn
+streamlit
